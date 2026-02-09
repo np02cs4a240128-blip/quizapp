@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"quizapp"},{"l":"quizapp.dao"},{"l":"quizapp.list"},{"l":"quizapp.manager"},{"l":"quizapp.model"},{"l":"quizapp.service"},{"l":"quizapp.ui"}];updateSearchResults();

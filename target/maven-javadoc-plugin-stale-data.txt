@@ -1,0 +1,52 @@
+@options
+@packages
+-classpath
+'C:/Users/Dell/.m2/repository/com/mysql/mysql-connector-j/9.1.0/mysql-connector-j-9.1.0.jar;C:/Users/Dell/.m2/repository/com/google/protobuf/protobuf-java/4.26.1/protobuf-java-4.26.1.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+23
+-sourcepath
+'C:/SandipSir/QuizApp/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/SandipSir/QuizApp/docs/javadoc/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'quiz-app 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'quiz-app 1.0-SNAPSHOT API'
+quizapp.dao
+quizapp.list
+quizapp
+quizapp.manager
+quizapp.model
+quizapp.service
+quizapp.ui
+C:\Users\Dell\.m2\repository\com\mysql\mysql-connector-j\9.1.0\mysql-connector-j-9.1.0.jar = 1770475535668
+C:\Users\Dell\.m2\repository\com\google\protobuf\protobuf-java\4.26.1\protobuf-java-4.26.1.jar = 1770475537380
+C:\SandipSir\QuizApp\src\main\java = 1770563619928
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\allclasses-index.html = 1770568715948
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\allpackages-index.html = 1770568715955
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\constant-values.html = 1770568714932
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\element-list = 1770568714693
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\help-doc.html = 1770568716092
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\index-all.html = 1770568716060
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\index.html = 1770568715700
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\member-search-index.js = 1770568715969
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\module-search-index.js = 1770568715958
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\overview-summary.html = 1770568716079
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\overview-tree.html = 1770568715681
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\package-search-index.js = 1770568715961
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\search.html = 1770568716067
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\serialized-form.html = 1770568715090
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\tag-search-index.js = 1770568715979
+C:\SandipSir\QuizApp\docs\javadoc\apidocs\type-search-index.js = 1770568715964
